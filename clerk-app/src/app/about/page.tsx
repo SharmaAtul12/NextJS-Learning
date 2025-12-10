@@ -1,8 +1,9 @@
 'use client'
 import React from 'react'
-import { useUser } from '@clerk/nextjs'
+import { UserButton, useUser } from '@clerk/nextjs'
 
 const About = () => {
+  // For Client Component 
   const { isSignedIn, user, isLoaded } = useUser();
 
   if (!isLoaded) {
@@ -16,6 +17,7 @@ const About = () => {
     <div>
       <h1>About Page</h1>
       <p>You Are Logged In As : {user.firstName}</p>
+      <UserButton />
     </div>
   )
 }

@@ -3,6 +3,7 @@
 // // Protecting All Routes In Clerk
 // // Isme Sirf /about other than signIn and SignUp he access kr skte ho . for contact route you have to login
 // // Means Iske Andar Jo Jo Routes Hai Vhi Public Routes hai Baki sb Protected routes hai
+
 // const isPublicRoute = createRouteMatcher(['/sign-in(.*)', '/sign-up(.*)', '/about'])
 
 // export default clerkMiddleware(async (auth, req) => {
