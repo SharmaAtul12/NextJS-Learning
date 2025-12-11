@@ -68,7 +68,10 @@ export default function Home() {
         </div>
         <div className="flex items-center gap-4">
           <span className="text-sm font-medium text-gray-500 hidden sm:block">
-            {user.primaryEmailAddress?.emailAddress}
+            {user.primaryEmailAddress?.emailAddress?.replace(
+                  /^(.{2})(.*)(@.*)$/,
+                  "$1****$3"
+                )}
           </span>
           <UserButton afterSignOutUrl="/" />
         </div>
